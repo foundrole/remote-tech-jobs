@@ -1,0 +1,54 @@
+# Remote tech jobs in the US: software engineer and data jobs
+
+Fully remote software engineer and data jobs in the United States that passed our remote check: no regular office days and no required travel of 10% or more. Taken from employers' own career sites and updated daily. Jobs added in the last 14 days, newest first: 21. Each role opens its job page on FoundRole.
+
+## Browse 21 jobs by category
+
+- [Software and technology](#software-and-technology): 13
+- [Data and analytics](#data-and-analytics): 8
+
+## More on FoundRole
+
+See more [fully remote jobs on FoundRole](https://www.foundrole.com/remote-jobs?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech). Free search shows a limited list of matches.
+
+- [Job alerts](https://www.foundrole.com/job-alerts?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech): save a search and new matching jobs come by email, daily, weekly or monthly, free.
+- [Salary comparison](https://www.foundrole.com/salary-comparison?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech): upload your resume or type your job to see what employers pay for it where you live.
+- [Is this job still open? Ghost job check](https://www.foundrole.com/is-this-job-still-open?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech): paste a job link. If the job is in our data, you see whether the employer still lists it and how often it was reposted.
+- [Job application tracker](https://www.foundrole.com/job-tracker?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech): keep every application on one free board, with follow-up reminders.
+- [ATS resume checker](https://www.foundrole.com/resume-checker?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech): upload your resume and see free what hiring software read from it. The section by section report is part of Pro.
+- [AI job search in ChatGPT and Claude](https://www.foundrole.com/ai-search-mcp?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech): ask for remote jobs in plain words and get openings with their apply links.
+
+## Software and technology
+
+| Role | Company | Location | Work mode | Pay | Posted |
+| --- | --- | --- | --- | --- | --- |
+| [Software Engineer](https://www.foundrole.com/jobs/software-engineer-at-unitedhealth-01a25857-5115-7c32-8520-0e270f4a2510?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | UnitedHealth | Boston, MA | Remote | $72.8K/yr - $130K/yr | 2026-12-08 |
+| [Staff Software Engineer](https://www.foundrole.com/jobs/staff-software-engineer-at-second-nature-01a1d301-2a6b-7004-a7f0-95d7cce878d4?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Second Nature | United States | Remote | $175K/yr - $195K/yr | 2026-12-07 |
+| [Healthcare ( Payer/ Claims) QA Automation Engineer – Selenium & Java](https://www.foundrole.com/jobs/healthcare-qa-automation-engineer-selenium-and-java-at-cognizant-01a2546d-a58f-7016-92c2-261a035e7a31?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Cognizant | Norfolk, VA | Remote | $53.5K/yr - $92K/yr | 2026-12-07 |
+| [Sr. Software Engineer - MarTech (Remote)](https://www.foundrole.com/jobs/sr-software-engineer-martech-at-rula-01a252b1-d289-7cc2-a2a0-8b91150f1fe7?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Rula | United States | Remote | $166K/yr - $203K/yr | 2026-12-07 |
+| [Senior Software Engineer](https://www.foundrole.com/jobs/senior-software-engineer-at-proxima-01a2522f-f166-789a-8da3-32cc3d29eaca?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Proxima | New York, NY | Remote | $150K/yr - $190K/yr | 2026-12-07 |
+| [Junior Software Engineer (Spring Boot)/Junior AI Engineer – Remote](https://www.foundrole.com/jobs/junior-software-engineer-junior-ai-engineer-at-synergisticit-01a24d9e-b6af-7d52-a156-8bb771d56775?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | SynergisticIT | San Jose, CA | Remote | $95K/yr - $154K/yr | 2026-12-06 |
+| [Senior Software Engineer](https://www.foundrole.com/jobs/senior-software-engineer-at-publicis-groupe-01a242bb-0b40-7747-9e9a-65ae608d6e9b?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Publicis Groupe | Irving, TX | Remote | $116.9K/yr - $182K/yr | 2026-12-04 |
+| [Cloud DevOps Engineer (Remote, Continental United States)](https://www.foundrole.com/jobs/cloud-devops-engineer-at-ica-01a24343-5a4b-749a-8f25-4b40adf271e0?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | ICA | Arlington, VA | Remote | $140K/yr | 2026-12-04 |
+| [Senior Software Engineer - API Development](https://www.foundrole.com/jobs/senior-software-engineer-api-development-at-sharetec-systems-01a1d1a1-f9a2-710a-8dfa-dc1ad1079206?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Sharetec Systems | United States | Remote | $110K/yr - $140K/yr | 2026-12-03 |
+| [Lead Software/ DevOps Engineer - Remote (EST/CST)](https://www.foundrole.com/jobs/lead-software-devops-engineer-at-unitedhealth-01a23715-2547-7934-a334-adf18a6589e2?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | UnitedHealth | Basking Ridge, NJ | Remote | $112.7K/yr - $193.2K/yr | 2026-12-02 |
+| [IoT Mobile QA Engineer - BLE & Matter](https://www.foundrole.com/jobs/iot-mobile-qa-engineer-ble-and-matter-at-nttdata-01a1f4d9-f49e-74e7-bfc7-4ae07fafcaf0?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Nttdata | Atlanta, GA | Remote | $70/hr - $80/hr | 2026-12-01 |
+| [Advanced Software Engineer](https://www.foundrole.com/jobs/advanced-software-engineer-at-relativity-01a23036-48c2-77e3-bb42-439aff6e98d6?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Relativity | Illinois | Remote | $155K/yr | 2026-12-01 |
+| [Full Stack Java Developer](https://www.foundrole.com/jobs/full-stack-java-developer-at-quadrant-01a228c2-bc58-7c25-a08c-3c7074c84ed8?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Quadrant | Fairfax, VA | Remote | $120K/yr | 2026-11-29 |
+
+## Data and analytics
+
+| Role | Company | Location | Work mode | Pay | Posted |
+| --- | --- | --- | --- | --- | --- |
+| [AIML Rapid Development Studio Internship](https://www.foundrole.com/jobs/aiml-rapid-development-studio-internship-at-fortrea-01a2555f-c259-788e-b402-ca38f60f5a5d?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Fortrea | Durham, NC | Remote | $21/hr | 2026-12-08 |
+| [Senior Data Scientist - Remote](https://www.foundrole.com/jobs/senior-data-scientist-at-unitedhealth-01a2501c-c02b-7431-8f97-dbf452f5e3ea?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | UnitedHealth | Eden Prairie, MN | Remote | $91.7K/yr - $163.7K/yr | 2026-12-07 |
+| [Engine Diagnostics Analytics and Data Engineer – Intern Summer 2027 - Onsite/Remote](https://www.foundrole.com/jobs/engine-diagnostics-analytics-data-engineer-intern-at-rtx-01a24e93-7134-7e20-a254-e17930f24d7a?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | RTX | East Hartford, CT | Remote | $37K/yr - $82K/yr | 2026-12-06 |
+| [Machine Learning Engineer II](https://www.foundrole.com/jobs/machine-learning-engineer-ii-at-roche-01a24703-cc20-70b1-9031-d4b70150fc2f?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Roche | Boston, MA | Remote | $110K/yr - $210K/yr | 2026-12-04 |
+| [Machine Learning Engineer III](https://www.foundrole.com/jobs/machine-learning-engineer-iii-at-roche-01a24703-cc1e-7e30-9c39-060fa1d836d7?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Roche | Boston, MA | Remote | $130.5K/yr - $248K/yr | 2026-12-04 |
+| [Collibra-Data Governance Developer](https://www.foundrole.com/jobs/collibra-data-governance-developer-at-capgemini-01a2421c-7cba-76f1-b59a-b66b2fd56c72?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Capgemini | Chicago, IL | Remote | $76K/yr | 2026-12-04 |
+| [Data Scientist, Mid-level (Remote, Continental United States)](https://www.foundrole.com/jobs/data-scientist-mid-level-at-ica-01a0b134-3eee-7889-a781-92bfd6a07163?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | ICA | Arlington, VA | Remote | $125K/yr | 2026-12-02 |
+| [Lead Application Development Engineers](https://www.foundrole.com/jobs/lead-application-development-engineers-at-centene-corporation-01a22b13-e05b-7deb-baf3-0a7ac2e23ac0?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Centene Corporation | New York, NY | Remote | $146.5K/yr - $200K/yr | 2026-11-30 |
+
+Run by [FoundRole](https://www.foundrole.com/?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech), a job search service. A bot updates this list from employers' own career sites.
+
+The list is licensed under [CC BY 4.0](LICENSE).
