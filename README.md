@@ -22,6 +22,7 @@ See more [fully remote jobs on FoundRole](https://www.foundrole.com/remote-jobs?
 
 | Role | Company | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| [Senior Software Engineer](https://www.foundrole.com/jobs/senior-software-engineer-at-lumen-technologies-01a26e0a-0627-7d6a-8219-e0c4af3c4688?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Lumen Technologies | United States | $84.6K/yr - $112.8K/yr | 2026-12-13 |
 | [Senior Test Engineer - SQL / Python](https://www.foundrole.com/jobs/senior-test-engineer-sql-python-at-gainwell-technologies-01a26290-386e-72dd-860a-e8ce3f43afad?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Gainwell Technologies | Virginia | $72.8K/yr - $104K/yr | 2026-12-10 |
 | [Senior Statistical Programmer](https://www.foundrole.com/jobs/senior-statistical-programmer-at-iqvia-01a25e73-f7b8-7fb9-aab1-7dde54678f3a?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | IQVIA | Durham, NC | $148.2K/yr - $165.7K/yr | 2026-12-10 |
 | [Business Professional - Enterprise AI Agent Testing](https://www.foundrole.com/jobs/business-professional-enterprise-ai-agent-testing-at-weekday-01a25a76-74f1-750e-80ee-26c7fe7e3c9b?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Weekday | United States | $25/hr - $45/hr | 2026-12-09 |
@@ -36,7 +37,6 @@ See more [fully remote jobs on FoundRole](https://www.foundrole.com/remote-jobs?
 | [Lead Software/ DevOps Engineer - Remote (EST/CST)](https://www.foundrole.com/jobs/lead-software-devops-engineer-at-unitedhealth-01a23715-2547-7934-a334-adf18a6589e2?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | UnitedHealth | Basking Ridge, NJ | $112.7K/yr - $193.2K/yr | 2026-12-02 |
 | [IoT Mobile QA Engineer - BLE & Matter](https://www.foundrole.com/jobs/iot-mobile-qa-engineer-ble-and-matter-at-nttdata-01a1f4d9-f49e-74e7-bfc7-4ae07fafcaf0?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Nttdata | Atlanta, GA | $70/hr - $80/hr | 2026-12-01 |
 | [Advanced Software Engineer](https://www.foundrole.com/jobs/advanced-software-engineer-at-relativity-01a23036-48c2-77e3-bb42-439aff6e98d6?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Relativity | Illinois | $155K/yr | 2026-12-01 |
-| [Full Stack Java Developer](https://www.foundrole.com/jobs/full-stack-java-developer-at-quadrant-01a228c2-bc58-7c25-a08c-3c7074c84ed8?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Quadrant | Fairfax, VA | $120K/yr | 2026-11-29 |
 
 ## Data and analytics
 
