@@ -1,11 +1,11 @@
 # Remote tech jobs in the US: software engineer and data jobs
 
-Fully remote software engineer and data jobs in the United States that passed our remote check: no regular office days and no required travel of 10% or more. Taken from employers' own career sites and updated daily. Jobs added in the last 14 days, newest first: 29. Each role opens its job page on FoundRole.
+Fully remote software engineer and data jobs in the United States that passed our remote check: no regular office days and no required travel of 10% or more. Taken from employers' own career sites and updated daily. Jobs added in the last 14 days, newest first: 26. Each role opens its job page on FoundRole.
 
-## Browse 29 jobs by category
+## Browse 26 jobs by category
 
-- [Software and technology](#software-and-technology): 18
-- [Data and analytics](#data-and-analytics): 11
+- [Software and technology](#software-and-technology): 17
+- [Data and analytics](#data-and-analytics): 9
 
 ## More on FoundRole
 
@@ -22,6 +22,7 @@ See more [fully remote jobs on FoundRole](https://www.foundrole.com/remote-jobs?
 
 | Role | Company | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| [Senior Software Engineer](https://www.foundrole.com/jobs/senior-software-engineer-at-ul-01a27c0f-5a89-7adb-88b4-f34b0b34c483?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | UL Solutions · UL | Northbrook, IL | $104.6K/yr - $174.3K/yr | 2026-12-15 |
 | [Senior Software Engineer (SecureView)](https://www.foundrole.com/jobs/senior-software-engineer-at-assured-information-security-ais-01a27613-556d-77df-99bf-bd70c87264fb?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Assured Information Security (AIS) | Rome, NY | $121K/yr - $177K/yr | 2026-12-14 |
 | [Software Engineer III (SecureView)](https://www.foundrole.com/jobs/software-engineer-iii-at-assured-information-security-ais-01a27613-556c-7287-b8de-bebb6bdf0195?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Assured Information Security (AIS) | Rome, NY | $104K/yr - $158K/yr | 2026-12-14 |
 | [Senior Software Engineer](https://www.foundrole.com/jobs/senior-software-engineer-at-lumen-technologies-01a26e0a-0627-7d6a-8219-e0c4af3c4688?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Lumen Technologies | United States | $84.6K/yr - $112.8K/yr | 2026-12-13 |
@@ -31,7 +32,6 @@ See more [fully remote jobs on FoundRole](https://www.foundrole.com/remote-jobs?
 | [Senior Statistical Programmer](https://www.foundrole.com/jobs/senior-statistical-programmer-at-iqvia-01a25e73-f7b8-7fb9-aab1-7dde54678f3a?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | IQVIA | Durham, NC | $148.2K/yr - $165.7K/yr | 2026-12-10 |
 | [Business Professional - Enterprise AI Agent Testing](https://www.foundrole.com/jobs/business-professional-enterprise-ai-agent-testing-at-weekday-01a25a76-74f1-750e-80ee-26c7fe7e3c9b?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Weekday | United States | $25/hr - $45/hr | 2026-12-09 |
 | [Staff Software Engineer](https://www.foundrole.com/jobs/staff-software-engineer-at-second-nature-01a1d301-2a6b-7004-a7f0-95d7cce878d4?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Second Nature | United States | $175K/yr - $195K/yr | 2026-12-07 |
-| [Healthcare ( Payer/ Claims) QA Automation Engineer – Selenium & Java](https://www.foundrole.com/jobs/healthcare-qa-automation-engineer-selenium-and-java-at-cognizant-01a2546d-a58f-7016-92c2-261a035e7a31?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Cognizant | Norfolk, VA | $53.5K/yr - $92K/yr | 2026-12-07 |
 | [Sr. Software Engineer - MarTech (Remote)](https://www.foundrole.com/jobs/sr-software-engineer-martech-at-rula-01a252b1-d289-7cc2-a2a0-8b91150f1fe7?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Rula | United States | $166K/yr - $203K/yr | 2026-12-07 |
 | [Senior Software Engineer](https://www.foundrole.com/jobs/senior-software-engineer-at-proxima-01a2522f-f166-789a-8da3-32cc3d29eaca?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Proxima | New York, NY | $150K/yr - $190K/yr | 2026-12-07 |
 | [Junior Java Backend Developer/Junior AI Engineer – Remote](https://www.foundrole.com/jobs/junior-java-backend-developer-junior-ai-engineer-at-synergisticit-01a24d69-8bd4-7472-976c-f7741825b624?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | SynergisticIT | United States | $95K/yr - $154K/yr | 2026-12-06 |
@@ -39,7 +39,6 @@ See more [fully remote jobs on FoundRole](https://www.foundrole.com/remote-jobs?
 | [Senior Software Engineer](https://www.foundrole.com/jobs/senior-software-engineer-at-publicis-groupe-01a242bb-0b40-7747-9e9a-65ae608d6e9b?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Publicis Groupe | Irving, TX | $116.9K/yr - $182K/yr | 2026-12-04 |
 | [Cloud DevOps Engineer (Remote, Continental United States)](https://www.foundrole.com/jobs/cloud-devops-engineer-at-ica-01a24343-5a4b-749a-8f25-4b40adf271e0?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | ICA | Arlington, VA | $140K/yr | 2026-12-04 |
 | [Senior Software Engineer - API Development](https://www.foundrole.com/jobs/senior-software-engineer-api-development-at-sharetec-systems-01a1d1a1-f9a2-710a-8dfa-dc1ad1079206?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Sharetec Systems | United States | $110K/yr - $140K/yr | 2026-12-03 |
-| [Lead Software/ DevOps Engineer - Remote (EST/CST)](https://www.foundrole.com/jobs/lead-software-devops-engineer-at-unitedhealth-01a23715-2547-7934-a334-adf18a6589e2?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | UnitedHealth | Basking Ridge, NJ | $112.7K/yr - $193.2K/yr | 2026-12-02 |
 
 ## Data and analytics
 
@@ -53,8 +52,6 @@ See more [fully remote jobs on FoundRole](https://www.foundrole.com/remote-jobs?
 | [Data Integration Specialist](https://www.foundrole.com/jobs/data-integration-specialist-at-casebook-pbc-01a26717-b9b8-7d73-b78e-3daeb43a2bff?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Casebook PBC | United States | $77K/yr - $89K/yr | 2026-12-11 |
 | [Medical Affairs Project Statistician (remote, anywhere in US or Canada)](https://www.foundrole.com/jobs/medical-affairs-project-statistician-at-syneos-health-01a25a93-74f4-75de-9ad3-c72328295d11?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Syneos Health | North Carolina | $80.6K/yr - $145K/yr | 2026-12-09 |
 | [Senior Data Scientist - Remote](https://www.foundrole.com/jobs/senior-data-scientist-at-unitedhealth-01a2501c-c02b-7431-8f97-dbf452f5e3ea?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | UnitedHealth | Eden Prairie, MN | $91.7K/yr - $163.7K/yr | 2026-12-07 |
-| [Machine Learning Engineer II](https://www.foundrole.com/jobs/machine-learning-engineer-ii-at-roche-01a24703-cc20-70b1-9031-d4b70150fc2f?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Roche | Boston, MA | $110K/yr - $210K/yr | 2026-12-04 |
-| [Machine Learning Engineer III](https://www.foundrole.com/jobs/machine-learning-engineer-iii-at-roche-01a24703-cc1e-7e30-9c39-060fa1d836d7?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Roche | Boston, MA | $130.5K/yr - $248K/yr | 2026-12-04 |
 | [Collibra-Data Governance Developer](https://www.foundrole.com/jobs/collibra-data-governance-developer-at-capgemini-01a2421c-7cba-76f1-b59a-b66b2fd56c72?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Capgemini | Chicago, IL | $76K/yr | 2026-12-04 |
 
 Run by [FoundRole](https://www.foundrole.com/?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech), a job search service. A bot updates this list from employers' own career sites.
