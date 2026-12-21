@@ -1,10 +1,10 @@
 # Remote tech jobs in the US: software engineer and data jobs
 
-Fully remote software engineer and data jobs in the United States that passed our remote check: no regular office days and no required travel of 10% or more. Taken from employers' own career sites and updated daily. Jobs added in the last 14 days, newest first: 28. Each role opens its job page on FoundRole.
+Fully remote software engineer and data jobs in the United States that passed our remote check: no regular office days and no required travel of 10% or more. Taken from employers' own career sites and updated daily. Jobs added in the last 14 days, newest first: 25. Each role opens its job page on FoundRole.
 
-## Browse 28 jobs by category
+## Browse 25 jobs by category
 
-- [Software and technology](#software-and-technology): 16
+- [Software and technology](#software-and-technology): 13
 - [Data and analytics](#data-and-analytics): 12
 
 ## More on FoundRole
@@ -35,14 +35,13 @@ See more [fully remote jobs on FoundRole](https://www.foundrole.com/remote-jobs?
 | [Senior Statistical Programmer](https://www.foundrole.com/jobs/senior-statistical-programmer-at-iqvia-01a25e73-f7b8-7fb9-aab1-7dde54678f3a?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | IQVIA | Durham, NC | $148.2K/yr - $165.7K/yr | 2026-12-10 |
 | [Business Professional - Enterprise AI Agent Testing](https://www.foundrole.com/jobs/business-professional-enterprise-ai-agent-testing-at-weekday-01a25a76-74f1-750e-80ee-26c7fe7e3c9b?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Weekday | United States | $25/hr - $45/hr | 2026-12-09 |
 | [Staff Software Engineer](https://www.foundrole.com/jobs/staff-software-engineer-at-second-nature-01a1d301-2a6b-7004-a7f0-95d7cce878d4?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Second Nature | United States | $175K/yr - $195K/yr | 2026-12-07 |
-| [Healthcare ( Payer/ Claims) QA Automation Engineer – Selenium & Java](https://www.foundrole.com/jobs/healthcare-qa-automation-engineer-selenium-and-java-at-cognizant-01a2546d-a58f-7016-92c2-261a035e7a31?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Cognizant | Norfolk, VA | $53.5K/yr - $92K/yr | 2026-12-07 |
-| [Senior Software Engineer](https://www.foundrole.com/jobs/senior-software-engineer-at-proxima-01a2522f-f166-789a-8da3-32cc3d29eaca?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Proxima | New York, NY | $150K/yr - $190K/yr | 2026-12-07 |
-| [Junior Java Backend Developer/Junior AI Engineer – Remote](https://www.foundrole.com/jobs/junior-java-backend-developer-junior-ai-engineer-at-synergisticit-01a24d69-8bd4-7472-976c-f7741825b624?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | SynergisticIT | United States | $95K/yr - $154K/yr | 2026-12-06 |
 
 ## Data and analytics
 
 | Role | Company | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| [Principal AI Engineer, AI Systems (Remote)](https://us.foundrole.com/jobs/principal-ai-engineer-ai-systems-at-crowdstrike-01a297bc-51c4-7efc-88b1-7e9c5ae7326d?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | CrowdStrike | United States | $195K/yr - $310K/yr | 2026-12-21 |
+| [Junior Machine Learning Engineer](https://us.foundrole.com/jobs/junior-machine-learning-engineer-at-weekday-01a2978b-7409-70ba-8d56-856baca3669d?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Weekday | United States | $60/hr - $120/hr | 2026-12-21 |
 | [Staff Data Scientist / ML Engineer](https://www.foundrole.com/jobs/staff-data-scientist-ml-engineer-at-root-insurance-01a28deb-5d5f-7a20-ac34-fb1fc345dc2a?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Root Insurance | United States | $171.4K/yr - $257K/yr | 2026-12-18 |
 | [IIS Data Analyst II](https://www.foundrole.com/jobs/iis-data-analyst-ii-at-bcd-travel-01a28958-a5d8-7827-a173-f38ed1a69445?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | BCD Travel | United States | $70K/yr - $75K/yr | 2026-12-18 |
 | [Director of Data Analytics and AI](https://www.foundrole.com/jobs/director-data-at-interplay-learning-01a28de3-5f7a-74b7-9f04-c60592de5f4a?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Interplay Learning | United States | $175K/yr - $200K/yr | 2026-12-18 |
@@ -53,8 +52,6 @@ See more [fully remote jobs on FoundRole](https://www.foundrole.com/remote-jobs?
 | [Data Governance Analyst](https://www.foundrole.com/jobs/data-governance-analyst-at-motorola-solutions-01a2750d-02b9-721a-9126-bb2759bffee3?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Motorola Solutions | Chicago, IL | $97.5K/yr - $98.8K/yr | 2026-12-14 |
 | [Junior Data Scientist/Junior Java Cloud Developer – Remote](https://www.foundrole.com/jobs/junior-data-scientist-junior-java-cloud-developer-at-synergisticit-01a27257-73f4-7c5d-8150-db6edbe87f25?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | SynergisticIT | Salt Lake City, UT | $95K/yr - $154K/yr | 2026-12-13 |
 | [Data Integration Specialist](https://www.foundrole.com/jobs/data-integration-specialist-at-casebook-pbc-01a26717-b9b8-7d73-b78e-3daeb43a2bff?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Casebook PBC | United States | $77K/yr - $89K/yr | 2026-12-11 |
-| [Senior Data Scientist - Remote](https://www.foundrole.com/jobs/senior-data-scientist-at-unitedhealth-01a2501c-c02b-7431-8f97-dbf452f5e3ea?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | UnitedHealth | Eden Prairie, MN | $91.7K/yr - $163.7K/yr | 2026-12-07 |
-| [Junior Software Engineer (Spring Boot)/Junior AI Engineer – Remote](https://www.foundrole.com/jobs/junior-software-engineer-junior-ai-engineer-at-synergisticit-01a24d9e-b6af-7d52-a156-8bb771d56775?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | SynergisticIT | San Jose, CA | $95K/yr - $154K/yr | 2026-12-06 |
 
 Run by [FoundRole](https://www.foundrole.com/?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech), a job search service. A bot updates this list from employers' own career sites.
 
