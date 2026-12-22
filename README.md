@@ -1,10 +1,10 @@
 # Remote tech jobs in the US: software engineer and data jobs
 
-Fully remote software engineer and data jobs in the United States that passed our remote check: no regular office days and no required travel of 10% or more. Taken from employers' own career sites and updated daily. Jobs added in the last 14 days, newest first: 25. Each role opens its job page on FoundRole.
+Fully remote software engineer and data jobs in the United States that passed our remote check: no regular office days and no required travel of 10% or more. Taken from employers' own career sites and updated daily. Jobs added in the last 14 days, newest first: 28. Each role opens its job page on FoundRole.
 
-## Browse 25 jobs by category
+## Browse 28 jobs by category
 
-- [Software and technology](#software-and-technology): 13
+- [Software and technology](#software-and-technology): 16
 - [Data and analytics](#data-and-analytics): 12
 
 ## More on FoundRole
@@ -22,10 +22,14 @@ See more [fully remote jobs on FoundRole](https://www.foundrole.com/remote-jobs?
 
 | Role | Company | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| [Sr Backend Software Engineer, Command & Control (Python)](https://us.foundrole.com/jobs/sr-backend-software-engineer-command-and-control-python-at-quindar-01a29b6e-ceec-77e8-aa25-e5571968a894?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Quindar | Denver, CO | $155K/yr - $190K/yr | 2026-12-21 |
+| [Principal Exadata Platform Engineer - Remote](https://us.foundrole.com/jobs/principal-exadata-platform-engineer-at-unitedhealth-01a29b63-3d56-7941-b2d8-12d70dd611d0?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | UnitedHealth | Eden Prairie, MN | $112.7K/yr - $193.2K/yr | 2026-12-21 |
+| [AWS Developer (Remote Opportunity)](https://us.foundrole.com/jobs/aws-developer-at-mind-computing-01a29a6f-2616-7f66-8dfd-2ed3fe319997?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Mind Computing | United States | $105K/yr - $115K/yr | 2026-12-21 |
+| [DevOps Engineer (Remote Opportunity)](https://us.foundrole.com/jobs/devops-engineer-at-mind-computing-01a29a6f-2617-7dc7-8d2d-ec619adb5030?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Mind Computing | United States | $120K/yr - $125K/yr | 2026-12-21 |
 | [Senior React Native / React Developer (Fully Remote)](https://www.foundrole.com/jobs/senior-react-native-react-developer-at-the-dyrt-01a276e9-4092-7393-b2ad-bc9fb9200901?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | The Dyrt | United States | $100K/yr - $125K/yr | 2026-12-18 |
 | [Manager Software Engineering](https://www.foundrole.com/jobs/manager-software-engineering-at-citizens-bank-01a285fd-9f6c-738b-be59-42bce8139156?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Citizens Bank | United States | $200K/yr - $231K/yr | 2026-12-17 |
 | [Senior DevOps Engineer/Architect](https://www.foundrole.com/jobs/senior-devops-engineer-architect-at-govcio-01a28483-f2da-7530-b3fc-8d70e5d1f5c4?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | GovCIO | United States | $143.2K/yr - $220K/yr | 2026-12-17 |
-| [Senior Software Engineer](https://www.foundrole.com/jobs/senior-software-engineer-at-ul-01a27c0f-5a89-7adb-88b4-f34b0b34c483?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | UL Solutions · UL | Northbrook, IL | $104.6K/yr - $174.3K/yr | 2026-12-15 |
+| [Senior QNXT QA Lead – Medicaid & Healthcare](https://www.foundrole.com/jobs/senior-qnxt-qa-lead-medicaid-and-healthcare-at-cognizant-01a27d66-bdd0-7c71-a95a-7e582ebceaa0?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Cognizant | Hartford, CT | $71.1K/yr - $112K/yr | 2026-12-15 |
 | [Engineering Manager, Platform](https://www.foundrole.com/jobs/engineering-manager-platform-at-givebutter-01a276e9-f594-7dec-8aba-87e5f06a8773?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Givebutter | New York, NY | $180K/yr - $200K/yr | 2026-12-14 |
 | [Senior Software Engineer (SecureView)](https://www.foundrole.com/jobs/senior-software-engineer-at-assured-information-security-ais-01a27613-556d-77df-99bf-bd70c87264fb?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Assured Information Security (AIS) | Rome, NY | $121K/yr - $177K/yr | 2026-12-14 |
 | [Software Engineer III (SecureView)](https://www.foundrole.com/jobs/software-engineer-iii-at-assured-information-security-ais-01a27613-556c-7287-b8de-bebb6bdf0195?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Assured Information Security (AIS) | Rome, NY | $104K/yr - $158K/yr | 2026-12-14 |
@@ -34,13 +38,12 @@ See more [fully remote jobs on FoundRole](https://www.foundrole.com/remote-jobs?
 | [Senior Test Engineer - SQL / Python](https://www.foundrole.com/jobs/senior-test-engineer-sql-python-at-gainwell-technologies-01a26290-386e-72dd-860a-e8ce3f43afad?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Gainwell Technologies | Virginia | $72.8K/yr - $104K/yr | 2026-12-10 |
 | [Senior Statistical Programmer](https://www.foundrole.com/jobs/senior-statistical-programmer-at-iqvia-01a25e73-f7b8-7fb9-aab1-7dde54678f3a?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | IQVIA | Durham, NC | $148.2K/yr - $165.7K/yr | 2026-12-10 |
 | [Business Professional - Enterprise AI Agent Testing](https://www.foundrole.com/jobs/business-professional-enterprise-ai-agent-testing-at-weekday-01a25a76-74f1-750e-80ee-26c7fe7e3c9b?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Weekday | United States | $25/hr - $45/hr | 2026-12-09 |
-| [Staff Software Engineer](https://www.foundrole.com/jobs/staff-software-engineer-at-second-nature-01a1d301-2a6b-7004-a7f0-95d7cce878d4?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Second Nature | United States | $175K/yr - $195K/yr | 2026-12-07 |
 
 ## Data and analytics
 
 | Role | Company | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
-| [Principal AI Engineer, AI Systems (Remote)](https://us.foundrole.com/jobs/principal-ai-engineer-ai-systems-at-crowdstrike-01a297bc-51c4-7efc-88b1-7e9c5ae7326d?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | CrowdStrike | United States | $195K/yr - $310K/yr | 2026-12-21 |
+| [Sr. Data Scientist II, Applied AI/ML (Remote)](https://us.foundrole.com/jobs/sr-data-scientist-ii-applied-ai-ml-at-crowdstrike-01a2974d-d84e-7c44-a94f-51828cd08c6e?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | CrowdStrike | Texas | $160K/yr - $260K/yr | 2026-12-21 |
 | [Junior Machine Learning Engineer](https://us.foundrole.com/jobs/junior-machine-learning-engineer-at-weekday-01a2978b-7409-70ba-8d56-856baca3669d?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Weekday | United States | $60/hr - $120/hr | 2026-12-21 |
 | [Staff Data Scientist / ML Engineer](https://www.foundrole.com/jobs/staff-data-scientist-ml-engineer-at-root-insurance-01a28deb-5d5f-7a20-ac34-fb1fc345dc2a?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Root Insurance | United States | $171.4K/yr - $257K/yr | 2026-12-18 |
 | [IIS Data Analyst II](https://www.foundrole.com/jobs/iis-data-analyst-ii-at-bcd-travel-01a28958-a5d8-7827-a173-f38ed1a69445?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | BCD Travel | United States | $70K/yr - $75K/yr | 2026-12-18 |
