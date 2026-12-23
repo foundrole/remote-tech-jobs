@@ -1,11 +1,11 @@
 # Remote tech jobs in the US: software engineer and data jobs
 
-Fully remote software engineer and data jobs in the United States that passed our remote check: no regular office days and no required travel of 10% or more. Taken from employers' own career sites and updated daily. Jobs added in the last 14 days, newest first: 28. Each role opens its job page on FoundRole.
+Fully remote software engineer and data jobs in the United States that passed our remote check: no regular office days and no required travel of 10% or more. Taken from employers' own career sites and updated daily. Jobs added in the last 14 days, newest first: 29. Each role opens its job page on FoundRole.
 
-## Browse 28 jobs by category
+## Browse 29 jobs by category
 
-- [Software and technology](#software-and-technology): 16
-- [Data and analytics](#data-and-analytics): 12
+- [Software and technology](#software-and-technology): 15
+- [Data and analytics](#data-and-analytics): 14
 
 ## More on FoundRole
 
@@ -37,12 +37,12 @@ See more [fully remote jobs on FoundRole](https://www.foundrole.com/remote-jobs?
 | [Senior Software Engineer (Backend, C#/.NET)](https://www.foundrole.com/jobs/senior-software-engineer-backend-at-climavision-01a26670-3c3e-7930-be82-90227ffd385a?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Climavision | United States | $115K/yr - $160K/yr | 2026-12-11 |
 | [Senior Test Engineer - SQL / Python](https://www.foundrole.com/jobs/senior-test-engineer-sql-python-at-gainwell-technologies-01a26290-386e-72dd-860a-e8ce3f43afad?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Gainwell Technologies | Virginia | $72.8K/yr - $104K/yr | 2026-12-10 |
 | [Senior Statistical Programmer](https://www.foundrole.com/jobs/senior-statistical-programmer-at-iqvia-01a25e73-f7b8-7fb9-aab1-7dde54678f3a?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | IQVIA | Durham, NC | $148.2K/yr - $165.7K/yr | 2026-12-10 |
-| [Business Professional - Enterprise AI Agent Testing](https://www.foundrole.com/jobs/business-professional-enterprise-ai-agent-testing-at-weekday-01a25a76-74f1-750e-80ee-26c7fe7e3c9b?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Weekday | United States | $25/hr - $45/hr | 2026-12-09 |
 
 ## Data and analytics
 
 | Role | Company | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| [Data Scientist II, Client Analysis](https://us.foundrole.com/jobs/data-scientist-ii-client-analysis-at-socure-01a29aa3-76bb-764c-b8d0-b84dfef4186f?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Socure | New York, NY | $150K/yr - $175K/yr | 2026-12-22 |
 | [Sr. Data Scientist II, Applied AI/ML (Remote)](https://us.foundrole.com/jobs/sr-data-scientist-ii-applied-ai-ml-at-crowdstrike-01a2974d-d84e-7c44-a94f-51828cd08c6e?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | CrowdStrike | Texas | $160K/yr - $260K/yr | 2026-12-21 |
 | [Junior Machine Learning Engineer](https://us.foundrole.com/jobs/junior-machine-learning-engineer-at-weekday-01a2978b-7409-70ba-8d56-856baca3669d?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Weekday | United States | $60/hr - $120/hr | 2026-12-21 |
 | [Staff Data Scientist / ML Engineer](https://www.foundrole.com/jobs/staff-data-scientist-ml-engineer-at-root-insurance-01a28deb-5d5f-7a20-ac34-fb1fc345dc2a?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Root Insurance | United States | $171.4K/yr - $257K/yr | 2026-12-18 |
@@ -55,6 +55,7 @@ See more [fully remote jobs on FoundRole](https://www.foundrole.com/remote-jobs?
 | [Data Governance Analyst](https://www.foundrole.com/jobs/data-governance-analyst-at-motorola-solutions-01a2750d-02b9-721a-9126-bb2759bffee3?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Motorola Solutions | Chicago, IL | $97.5K/yr - $98.8K/yr | 2026-12-14 |
 | [Junior Data Scientist/Junior Java Cloud Developer – Remote](https://www.foundrole.com/jobs/junior-data-scientist-junior-java-cloud-developer-at-synergisticit-01a27257-73f4-7c5d-8150-db6edbe87f25?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | SynergisticIT | Salt Lake City, UT | $95K/yr - $154K/yr | 2026-12-13 |
 | [Data Integration Specialist](https://www.foundrole.com/jobs/data-integration-specialist-at-casebook-pbc-01a26717-b9b8-7d73-b78e-3daeb43a2bff?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Casebook PBC | United States | $77K/yr - $89K/yr | 2026-12-11 |
+| [Senior Business Data Analyst, - Remote](https://www.foundrole.com/jobs/data-analyst-2-at-unitedhealth-01a26483-5970-7201-809f-82f060a529a9?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | UnitedHealth | Basking Ridge, NJ | $91.7K/yr - $163.7K/yr | 2026-12-11 |
 
 Run by [FoundRole](https://www.foundrole.com/?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech), a job search service. A bot updates this list from employers' own career sites.
 
