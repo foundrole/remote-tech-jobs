@@ -22,6 +22,7 @@ See more [fully remote jobs on FoundRole](https://www.foundrole.com/remote-jobs?
 
 | Role | Company | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| [Senior Automation Test Engineer (Selenium/Java)](https://us.foundrole.com/jobs/senior-automation-test-engineer-at-cognizant-01a2a999-d97d-7bf3-8eb3-61b23c9f7076?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Cognizant | Raleigh, NC | $60K/yr - $100K/yr | 2026-12-24 |
 | [Java Developer](https://us.foundrole.com/jobs/java-developer-at-cognizant-01a2a5e5-bac2-72e9-8861-79e1119cba11?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Cognizant | Alpharetta, GA | $90K/yr - $100K/yr | 2026-12-23 |
 | [Sr Backend Software Engineer, Command & Control (Python)](https://us.foundrole.com/jobs/sr-backend-software-engineer-command-and-control-python-at-quindar-01a29b6e-ceec-77e8-aa25-e5571968a894?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Quindar | Denver, CO | $155K/yr - $190K/yr | 2026-12-21 |
 | [Principal Exadata Platform Engineer - Remote](https://us.foundrole.com/jobs/principal-exadata-platform-engineer-at-unitedhealth-01a29b63-3d56-7941-b2d8-12d70dd611d0?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | UnitedHealth | Eden Prairie, MN | $112.7K/yr - $193.2K/yr | 2026-12-21 |
@@ -35,12 +36,12 @@ See more [fully remote jobs on FoundRole](https://www.foundrole.com/remote-jobs?
 | [Software Engineer III (SecureView)](https://www.foundrole.com/jobs/software-engineer-iii-at-assured-information-security-ais-01a27613-556c-7287-b8de-bebb6bdf0195?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Assured Information Security (AIS) | Rome, NY | $104K/yr - $158K/yr | 2026-12-14 |
 | [Board Support Package (BSP) Development Engineer (Remote)](https://www.foundrole.com/jobs/board-support-package-development-engineer-at-capgemini-01a1fa13-8652-76d2-8257-d38b86d8f2bf?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Capgemini | Atlanta, GA | $73.2K/yr - $174K/yr | 2026-12-12 |
 | [Senior Software Engineer (Backend, C#/.NET)](https://www.foundrole.com/jobs/senior-software-engineer-backend-at-climavision-01a26670-3c3e-7930-be82-90227ffd385a?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Climavision | United States | $115K/yr - $160K/yr | 2026-12-11 |
-| [Senior Test Engineer - SQL / Python](https://www.foundrole.com/jobs/senior-test-engineer-sql-python-at-gainwell-technologies-01a26290-386e-72dd-860a-e8ce3f43afad?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Gainwell Technologies | Virginia | $72.8K/yr - $104K/yr | 2026-12-10 |
 
 ## Data and analytics
 
 | Role | Company | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| [Data Engineer- Supply Chain (Remote)](https://us.foundrole.com/jobs/data-engineer-supply-chain-at-cisco-01a2ac59-6410-77e1-8382-bd5b3ea12d49?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Cisco | Portland, OR | $167.7K/yr - $282K/yr | 2026-12-25 |
 | [Senior Machine Learning Modeler](https://us.foundrole.com/jobs/senior-machine-learning-modeler-at-milliman-intelliscript-01a2a487-696b-79e1-aa6d-8a3422faae9d?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Milliman IntelliScript | Seattle, WA | $119.8K/yr - $227.4K/yr | 2026-12-23 |
 | [Data Scientist II, Client Analysis](https://us.foundrole.com/jobs/data-scientist-ii-client-analysis-at-socure-01a29aa3-76bb-764c-b8d0-b84dfef4186f?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Socure | New York, NY | $150K/yr - $175K/yr | 2026-12-22 |
 | [Sr. Data Scientist II, Applied AI/ML (Remote)](https://us.foundrole.com/jobs/sr-data-scientist-ii-applied-ai-ml-at-crowdstrike-01a2974d-d84e-7c44-a94f-51828cd08c6e?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | CrowdStrike | Texas | $160K/yr - $260K/yr | 2026-12-21 |
@@ -54,7 +55,6 @@ See more [fully remote jobs on FoundRole](https://www.foundrole.com/remote-jobs?
 | [Data Governance Analyst](https://www.foundrole.com/jobs/data-governance-analyst-at-motorola-solutions-01a2750d-02b9-721a-9126-bb2759bffee3?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Motorola Solutions | Chicago, IL | $97.5K/yr - $98.8K/yr | 2026-12-14 |
 | [Junior Data Scientist/Junior Java Cloud Developer – Remote](https://www.foundrole.com/jobs/junior-data-scientist-junior-java-cloud-developer-at-synergisticit-01a27257-73f4-7c5d-8150-db6edbe87f25?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | SynergisticIT | Salt Lake City, UT | $95K/yr - $154K/yr | 2026-12-13 |
 | [Data Integration Specialist](https://www.foundrole.com/jobs/data-integration-specialist-at-casebook-pbc-01a26717-b9b8-7d73-b78e-3daeb43a2bff?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Casebook PBC | United States | $77K/yr - $89K/yr | 2026-12-11 |
-| [Senior Business Data Analyst, - Remote](https://www.foundrole.com/jobs/data-analyst-2-at-unitedhealth-01a26483-5970-7201-809f-82f060a529a9?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | UnitedHealth | Basking Ridge, NJ | $91.7K/yr - $163.7K/yr | 2026-12-11 |
 
 Run by [FoundRole](https://www.foundrole.com/?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech), a job search service. A bot updates this list from employers' own career sites.
 
