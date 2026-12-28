@@ -1,11 +1,11 @@
 # Remote tech jobs in the US: software engineer and data jobs
 
-Fully remote software engineer and data jobs in the United States that passed our remote check: no regular office days and no required travel of 10% or more. Taken from employers' own career sites and updated daily. Jobs added in the last 14 days, newest first: 26. Each role opens its job page on FoundRole.
+Fully remote software engineer and data jobs in the United States that passed our remote check: no regular office days and no required travel of 10% or more. Taken from employers' own career sites and updated daily. Jobs added in the last 14 days, newest first: 19. Each role opens its job page on FoundRole.
 
-## Browse 26 jobs by category
+## Browse 19 jobs by category
 
-- [Software and technology](#software-and-technology): 13
-- [Data and analytics](#data-and-analytics): 13
+- [Software and technology](#software-and-technology): 10
+- [Data and analytics](#data-and-analytics): 9
 
 ## More on FoundRole
 
@@ -32,27 +32,20 @@ See more [fully remote jobs on FoundRole](https://www.foundrole.com/remote-jobs?
 | [Senior React Native / React Developer (Fully Remote)](https://www.foundrole.com/jobs/senior-react-native-react-developer-at-the-dyrt-01a276e9-4092-7393-b2ad-bc9fb9200901?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | The Dyrt | United States | $100K/yr - $125K/yr | 2026-12-18 |
 | [Senior QNXT QA Lead – Medicaid & Healthcare](https://www.foundrole.com/jobs/senior-qnxt-qa-lead-medicaid-and-healthcare-at-cognizant-01a27d66-bdd0-7c71-a95a-7e582ebceaa0?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Cognizant | Hartford, CT | $71.1K/yr - $112K/yr | 2026-12-15 |
 | [Engineering Manager, Platform](https://www.foundrole.com/jobs/engineering-manager-platform-at-givebutter-01a276e9-f594-7dec-8aba-87e5f06a8773?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Givebutter | New York, NY | $180K/yr - $200K/yr | 2026-12-14 |
-| [Senior Software Engineer (SecureView)](https://www.foundrole.com/jobs/senior-software-engineer-at-assured-information-security-ais-01a27613-556d-77df-99bf-bd70c87264fb?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Assured Information Security (AIS) | Rome, NY | $121K/yr - $177K/yr | 2026-12-14 |
-| [Software Engineer III (SecureView)](https://www.foundrole.com/jobs/software-engineer-iii-at-assured-information-security-ais-01a27613-556c-7287-b8de-bebb6bdf0195?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Assured Information Security (AIS) | Rome, NY | $104K/yr - $158K/yr | 2026-12-14 |
-| [Senior Software Engineer (Backend, C#/.NET)](https://www.foundrole.com/jobs/senior-software-engineer-backend-at-climavision-01a26670-3c3e-7930-be82-90227ffd385a?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Climavision | United States | $115K/yr - $160K/yr | 2026-12-11 |
 
 ## Data and analytics
 
 | Role | Company | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
-| [Sr Staff Applied AI Research Engineer](https://us.foundrole.com/jobs/sr-staff-applied-ai-research-engineer-at-cisco-01a2b287-0c7f-7eac-b3b2-9aa772596f45?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Cisco | San Francisco, CA | $256.9K/yr - $383.5K/yr | 2026-12-26 |
 | [Data Engineer- Supply Chain (Remote)](https://us.foundrole.com/jobs/data-engineer-supply-chain-at-cisco-01a2ac59-6410-77e1-8382-bd5b3ea12d49?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Cisco | Portland, OR | $167.7K/yr - $282K/yr | 2026-12-25 |
 | [Senior Machine Learning Modeler](https://us.foundrole.com/jobs/senior-machine-learning-modeler-at-milliman-intelliscript-01a2a487-696b-79e1-aa6d-8a3422faae9d?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Milliman IntelliScript | Seattle, WA | $119.8K/yr - $227.4K/yr | 2026-12-23 |
 | [Data Scientist II, Client Analysis](https://us.foundrole.com/jobs/data-scientist-ii-client-analysis-at-socure-01a29aa3-76bb-764c-b8d0-b84dfef4186f?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Socure | New York, NY | $150K/yr - $175K/yr | 2026-12-22 |
 | [Sr. Data Scientist II, Applied AI/ML (Remote)](https://us.foundrole.com/jobs/sr-data-scientist-ii-applied-ai-ml-at-crowdstrike-01a2974d-d84e-7c44-a94f-51828cd08c6e?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | CrowdStrike | Texas | $160K/yr - $260K/yr | 2026-12-21 |
-| [Junior Machine Learning Engineer](https://us.foundrole.com/jobs/junior-machine-learning-engineer-at-weekday-01a2978b-7409-70ba-8d56-856baca3669d?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Weekday | United States | $60/hr - $120/hr | 2026-12-21 |
 | [Staff Data Scientist / ML Engineer](https://www.foundrole.com/jobs/staff-data-scientist-ml-engineer-at-root-insurance-01a28deb-5d5f-7a20-ac34-fb1fc345dc2a?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Root Insurance | United States | $171.4K/yr - $257K/yr | 2026-12-18 |
 | [Director of Data Analytics and AI](https://www.foundrole.com/jobs/director-data-at-interplay-learning-01a28de3-5f7a-74b7-9f04-c60592de5f4a?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Interplay Learning | United States | $175K/yr - $200K/yr | 2026-12-18 |
 | [Director of Artificial Intelligence (AI)](https://www.foundrole.com/jobs/director-artificial-intelligence-at-emergent-software-01a28c5f-7d7b-7ca7-860e-f761e03e2fcd?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Emergent Software | Atlanta, GA | $275K/yr - $325K/yr | 2026-12-18 |
 | [Sr. Manager, Data Engineering](https://www.foundrole.com/jobs/sr-manager-data-engineering-at-unitedlex-01a284f6-b355-7ce9-8124-f4045b92a2fe?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | UnitedLex | United States | $140K/yr - $185K/yr | 2026-12-17 |
 | [Data Platform Engineer](https://www.foundrole.com/jobs/data-platform-engineer-at-climavision-01a241e1-ed2e-7d5c-a2ec-1b5be28d7121?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Climavision | United States | $100K/yr - $130K/yr | 2026-12-14 |
-| [Data Governance Analyst](https://www.foundrole.com/jobs/data-governance-analyst-at-motorola-solutions-01a2750d-02b9-721a-9126-bb2759bffee3?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Motorola Solutions | Chicago, IL | $97.5K/yr - $98.8K/yr | 2026-12-14 |
-| [Junior Data Scientist/Junior Java Cloud Developer – Remote](https://www.foundrole.com/jobs/junior-data-scientist-junior-java-cloud-developer-at-synergisticit-01a27257-73f4-7c5d-8150-db6edbe87f25?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | SynergisticIT | Salt Lake City, UT | $95K/yr - $154K/yr | 2026-12-13 |
 
 Run by [FoundRole](https://www.foundrole.com/?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech), a job search service. A bot updates this list from employers' own career sites.
 
