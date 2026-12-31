@@ -1,11 +1,11 @@
 # Remote tech jobs in the US: software engineer and data jobs
 
-Fully remote software engineer and data jobs in the United States that passed our remote check: no regular office days and no required travel of 10% or more. Taken from employers' own career sites and updated daily. Jobs added in the last 14 days, newest first: 20. Each role opens its job page on FoundRole.
+Fully remote software engineer and data jobs in the United States that passed our remote check: no regular office days and no required travel of 10% or more. Taken from employers' own career sites and updated daily. Jobs added in the last 14 days, newest first: 23. Each role opens its job page on FoundRole.
 
-## Browse 20 jobs by category
+## Browse 23 jobs by category
 
-- [Software and technology](#software-and-technology): 10
-- [Data and analytics](#data-and-analytics): 10
+- [Software and technology](#software-and-technology): 12
+- [Data and analytics](#data-and-analytics): 11
 
 ## More on FoundRole
 
@@ -22,11 +22,13 @@ See more [fully remote jobs on FoundRole](https://www.foundrole.com/remote-jobs?
 
 | Role | Company | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| [Functional Tester (Remote Opportunity)](https://us.foundrole.com/jobs/functional-tester-at-mind-computing-01a2c7ce-77e0-7252-bc9f-6cbbf8f9052d?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Mind Computing | United States | $85K/yr - $95K/yr | 2026-12-30 |
+| [Java Developer (Remote Opportunity)](https://us.foundrole.com/jobs/java-developer-at-mind-computing-01a2c7ce-77e1-7514-914a-26d29571d980?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Mind Computing | United States | $105K/yr - $115K/yr | 2026-12-30 |
+| [Automation Tester (Remote Opportunity)](https://us.foundrole.com/jobs/automation-tester-at-mind-computing-01a2c797-fcff-7b70-9f15-065c1e86c565?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Mind Computing | United States | $95K/yr - $105K/yr | 2026-12-30 |
 | [Software Engineer II](https://us.foundrole.com/jobs/software-engineer-ii-at-payscale-01a2c417-a7af-74c2-bbd6-717b88e9a6a5?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Payscale | United States | $100K/yr - $150K/yr | 2026-12-29 |
 | [Senior iOS Engineer](https://us.foundrole.com/jobs/senior-ios-engineer-at-angel-studios-01a2c39e-7241-79ea-940e-9a0efac4eb12?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Angel Studios | Provo, UT | $137K/yr - $153K/yr | 2026-12-29 |
 | [Healthcare QA Automation Engineer – Claims & EDI](https://us.foundrole.com/jobs/healthcare-qa-automation-engineer-claims-and-edi-at-cognizant-01a2b550-aa3c-7bc3-b296-a9af951f2847?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Cognizant | Richmond, VA | $71.1K/yr - $112.5K/yr | 2026-12-26 |
 | [Senior Automation Test Engineer (Selenium/Java)](https://us.foundrole.com/jobs/senior-automation-test-engineer-at-cognizant-01a2a999-d97d-7bf3-8eb3-61b23c9f7076?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Cognizant | Raleigh, NC | $60K/yr - $100K/yr | 2026-12-24 |
-| [Java Developer](https://us.foundrole.com/jobs/java-developer-at-cognizant-01a2a5e5-bac2-72e9-8861-79e1119cba11?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Cognizant | Alpharetta, GA | $90K/yr - $100K/yr | 2026-12-23 |
 | [Sr Backend Software Engineer, Command & Control (Python)](https://us.foundrole.com/jobs/sr-backend-software-engineer-command-and-control-python-at-quindar-01a29b6e-ceec-77e8-aa25-e5571968a894?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Quindar | Denver, CO | $155K/yr - $190K/yr | 2026-12-21 |
 | [Principal Exadata Platform Engineer - Remote](https://us.foundrole.com/jobs/principal-exadata-platform-engineer-at-unitedhealth-01a29b63-3d56-7941-b2d8-12d70dd611d0?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | UnitedHealth | Eden Prairie, MN | $112.7K/yr - $193.2K/yr | 2026-12-21 |
 | [AWS Developer (Remote Opportunity)](https://us.foundrole.com/jobs/aws-developer-at-mind-computing-01a29a6f-2616-7f66-8dfd-2ed3fe319997?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Mind Computing | United States | $105K/yr - $115K/yr | 2026-12-21 |
@@ -37,6 +39,8 @@ See more [fully remote jobs on FoundRole](https://www.foundrole.com/remote-jobs?
 
 | Role | Company | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| [ETL/Data Integration Developer (Remote Opportunity)](https://us.foundrole.com/jobs/etl-data-integration-developer-at-mind-computing-01a2c7ce-77de-77f5-bf68-3566208f6fa0?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Mind Computing | United States | $105K/yr - $115K/yr | 2026-12-30 |
+| [Data Engineer - Data Bricks](https://us.foundrole.com/jobs/data-engineer-data-bricks-at-angel-studios-01a2c7ac-9967-7b51-aff4-41bed8113d97?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Angel Studios | Provo, UT | $148K/yr - $165K/yr | 2026-12-30 |
 | [Data Scientist - Artificial Intelligence](https://us.foundrole.com/jobs/data-scientist-artificial-intelligence-at-danta-technologies-01a2c3f3-b94a-7c8d-a6c7-85d762b21ea5?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Danta Technologies | San Francisco, CA | $45/hr | 2026-12-29 |
 | [Senior Specialist, Application Developer - Full Stack Developer](https://us.foundrole.com/jobs/senior-specialist-application-developer-full-stack-developer-at-l3harris-technologies-01a2c482-d366-7c74-a27d-62e830c128ce?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | L3Harris Technologies | Rochester, NY | $108.5K/yr - $201.5K/yr | 2026-12-29 |
 | [Data Engineer- Supply Chain (Remote)](https://us.foundrole.com/jobs/data-engineer-supply-chain-at-cisco-01a2ac59-6410-77e1-8382-bd5b3ea12d49?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Cisco | Portland, OR | $167.7K/yr - $282K/yr | 2026-12-25 |
@@ -46,7 +50,6 @@ See more [fully remote jobs on FoundRole](https://www.foundrole.com/remote-jobs?
 | [Staff Data Scientist / ML Engineer](https://www.foundrole.com/jobs/staff-data-scientist-ml-engineer-at-root-insurance-01a28deb-5d5f-7a20-ac34-fb1fc345dc2a?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Root Insurance | United States | $171.4K/yr - $257K/yr | 2026-12-18 |
 | [Director of Data Analytics and AI](https://www.foundrole.com/jobs/director-data-at-interplay-learning-01a28de3-5f7a-74b7-9f04-c60592de5f4a?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Interplay Learning | United States | $175K/yr - $200K/yr | 2026-12-18 |
 | [Director of Artificial Intelligence (AI)](https://www.foundrole.com/jobs/director-artificial-intelligence-at-emergent-software-01a28c5f-7d7b-7ca7-860e-f761e03e2fcd?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | Emergent Software | Atlanta, GA | $275K/yr - $325K/yr | 2026-12-18 |
-| [Sr. Manager, Data Engineering](https://www.foundrole.com/jobs/sr-manager-data-engineering-at-unitedlex-01a284f6-b355-7ce9-8124-f4045b92a2fe?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech) | UnitedLex | United States | $140K/yr - $185K/yr | 2026-12-17 |
 
 Run by [FoundRole](https://www.foundrole.com/?utm_source=github&utm_medium=repo&utm_campaign=us-remote-tech), a job search service. A bot updates this list from employers' own career sites.
 
